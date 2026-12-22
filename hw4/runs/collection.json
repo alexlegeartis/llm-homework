@@ -1,0 +1,18 @@
+{
+  "tasks": 512,
+  "group_size": 4,
+  "generations": 2048,
+  "seed": 42,
+  "temperature": 0.9,
+  "top_p": 0.95,
+  "pairs": 280,
+  "groups_by_number_correct": {
+    "0": 189,
+    "1": 125,
+    "2": 91,
+    "3": 64,
+    "4": 43
+  },
+  "minutes": 11.586699850266667,
+  "peak_gib": 4.345037937164307
+}

@@ -1,0 +1,20 @@
+{
+  "n": 2048,
+  "parsed": 1900,
+  "bare": 2,
+  "short_prefix": 16,
+  "repeated_marker": 1,
+  "no_digits_before_marker": 2,
+  "bare_correct": 0,
+  "short_prefix_correct": 1,
+  "repeated_marker_correct": 0,
+  "correct": 812,
+  "groups_by_number_correct": {
+    "0": 176,
+    "1": 90,
+    "2": 92,
+    "3": 78,
+    "4": 76
+  },
+  "mixed_groups": 260
+}

@@ -1,0 +1,283 @@
+{
+  "base": {
+    "dev": {
+      "n": 300,
+      "parsed": 295,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "correct": 110,
+    "test": {
+      "n": 1319,
+      "parsed": 1293,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0
+    }
+  },
+  "dpo": {
+    "dev": {
+      "n": 300,
+      "parsed": 292,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "correct": 143,
+    "vs_base": {
+      "only_new": 49,
+      "only_base": 16,
+      "p_value": 5.084767048790177e-05,
+      "delta": 0.11000000000000004
+    },
+    "test": {
+      "n": 1319,
+      "parsed": 1270,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0
+    }
+  },
+  "dpo_beta": {
+    "dev": {
+      "n": 300,
+      "parsed": 296,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "correct": 128,
+    "vs_base": {
+      "only_new": 39,
+      "only_base": 21,
+      "p_value": 0.027340133868077935,
+      "delta": 0.06000000000000005
+    }
+  },
+  "grpo": {
+    "dev": {
+      "n": 300,
+      "parsed": 294,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "correct": 121,
+    "vs_base": {
+      "only_new": 31,
+      "only_base": 20,
+      "p_value": 0.16077960181198847,
+      "delta": 0.03666666666666668
+    },
+    "test": {
+      "n": 1319,
+      "parsed": 1285,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0
+    }
+  },
+  "settings": {
+    "style": "compact",
+    "batch_size": 48,
+    "dev_only": false
+  },
+  "grpo_vs_dpo": {
+    "only_new": 15,
+    "only_base": 37,
+    "p_value": 0.003185253447776759,
+    "delta": -0.07333333333333336
+  },
+  "dpo_vs_dpo_beta": {
+    "only_new": 24,
+    "only_base": 9,
+    "p_value": 0.013530986849218607,
+    "delta": 0.04999999999999999
+  },
+  "initial": {
+    "base": {
+      "correct": 125,
+      "mean_answer_tokens": 106.007,
+      "n": 300,
+      "parsed": 288,
+      "bare": 0,
+      "short_prefix": 3,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "dpo": {
+      "correct": 158,
+      "mean_answer_tokens": 145.81,
+      "n": 300,
+      "parsed": 271,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 1,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    }
+  },
+  "brief": {
+    "base": {
+      "correct": 93,
+      "mean_answer_tokens": 82.747,
+      "n": 300,
+      "parsed": 287,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "dpo": {
+      "correct": 146,
+      "mean_answer_tokens": 110.977,
+      "n": 300,
+      "parsed": 287,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "dpo_beta": {
+      "correct": 131,
+      "mean_answer_tokens": 100.887,
+      "n": 300,
+      "parsed": 284,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "grpo": {
+      "correct": 123,
+      "mean_answer_tokens": 97.22,
+      "n": 300,
+      "parsed": 290,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    }
+  },
+  "examples": {
+    "base": {
+      "correct": 142,
+      "mean_answer_tokens": 101.503,
+      "n": 300,
+      "parsed": 290,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "dpo": {
+      "correct": 165,
+      "mean_answer_tokens": 131.753,
+      "n": 300,
+      "parsed": 287,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "dpo_beta": {
+      "correct": 155,
+      "mean_answer_tokens": 121.54,
+      "n": 300,
+      "parsed": 286,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    },
+    "grpo": {
+      "correct": 153,
+      "mean_answer_tokens": 108.903,
+      "n": 300,
+      "parsed": 291,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    }
+  },
+  "labels": {
+    "dpo": {
+      "correct": 154,
+      "mean_answer_tokens": 136.487,
+      "n": 300,
+      "parsed": 283,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 0,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 0
+    }
+  },
+  "terse": {
+    "dpo": {
+      "correct": 123,
+      "mean_answer_tokens": 107.137,
+      "n": 300,
+      "parsed": 278,
+      "bare": 0,
+      "short_prefix": 0,
+      "repeated_marker": 2,
+      "no_digits_before_marker": 0,
+      "bare_correct": 0,
+      "short_prefix_correct": 0,
+      "repeated_marker_correct": 2
+    }
+  }
+}

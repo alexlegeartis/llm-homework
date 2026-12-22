@@ -1,0 +1,10 @@
+/data/
+/score.py
+/outputs/
+/adapters/
+*.zip
+*.safetensors
+*.pyc
+__pycache__/
+.venv/
+.cache/

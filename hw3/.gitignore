@@ -1,0 +1,14 @@
+/data/
+/score.py
+/runs/*/adapter/
+/runs/*/errors.jsonl
+/runs/smoke/
+/adapter/
+/hw3-adapter.zip
+/hw3-colab.zip
+/.cache/
+/.venv/
+/__pycache__/
+/tests/__pycache__/
+*.safetensors
+*.pyc

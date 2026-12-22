@@ -1,0 +1,64 @@
+{"id":"t_0061","calls":[{"name":"stock_get_stock_quote_type_data","arguments":{"symbol":"TSLA","region":"US"}},{"name":"stock_get_stock_quote_type_data","arguments":{"symbol":"VOW.DE","region":"DE"}}]}
+{"id":"t_0164","calls":[]}
+{"id":"t_0258","calls":[{"name":"company_info","arguments":{"q":"Microsoft Corporation"}},{"name":"company_info","arguments":{"q":"Amazon.com Inc."}}]}
+{"id":"t_0488","calls":[{"name":"rgb_to_hsl","arguments":{"r":0,"g":0,"b":255}}]}
+{"id":"t_0263","calls":[{"name":"is_armstrong_number","arguments":{"num":153}},{"name":"binary_search","arguments":{"arr":[1,5,10,15,20,25],"target":25}}]}
+{"id":"t_0332","calls":[{"name":"theme_detail","arguments":{"dtid":556677}},{"name":"theme_detail","arguments":{"dtid":889900}},{"name":"theme_detail","arguments":{"dtid":223344}}]}
+{"id":"t_0441","calls":[{"name":"fetch_track_details","arguments":{"track_id":"6y0igZArWnL6O91FH8sXDh"}}]}
+{"id":"t_0053","calls":[{"name":"find_first_non_repeating_char","arguments":{"s":"alphabet"}},{"name":"generate_random_string","arguments":{"length":12,"lowercase":true}}]}
+{"id":"t_0453","calls":[{"name":"convert_cooking_measurements","arguments":{"quantity":1.5,"from_unit":"cup","to_unit":"gram","item":"flour"}}]}
+{"id":"t_0115","calls":[{"name":"get_ios_app","arguments":{"is_id":"504799998"}},{"name":"get_ios_app","arguments":{"is_id":"885256633"}}]}
+{"id":"t_0459","calls":[{"name":"drink_by_id","arguments":{"is_id":"24680"}},{"name":"search_foods_using_keywords","arguments":{"query":"beef tomato"}},{"name":"menudetails","arguments":{"lang":"es","is_id":"13579"}}]}
+{"id":"t_0308","calls":[{"name":"neuronal_activity_rate","arguments":{"synaptic_input_rate":50,"synaptic_weight":1.5,"decay_constant":0.2}}]}
+{"id":"t_0319","calls":[{"name":"get_specific_pizza","arguments":{"is_id":501}},{"name":"get_specific_pizza","arguments":{"is_id":502}},{"name":"get_specific_pizza","arguments":{"is_id":503}}]}
+{"id":"t_0285","calls":[{"name":"shares_float","arguments":{"symbol":"FB"}},{"name":"all_crypto","arguments":{"page":"2","lang":"es"}}]}
+{"id":"t_0216","calls":[{"name":"capture_screenshot","arguments":{"url":"https://techblog.example.com"}},{"name":"capture_screenshot","arguments":{"url":"https://fashionblog.example.com"}}]}
+{"id":"t_0402","calls":[{"name":"webcams_list_category_category_category","arguments":{"category":"stadiums,arenas,race tracks","lang":"ru","show":"webcams:image,location"}}]}
+{"id":"t_0294","calls":[{"name":"time","arguments":{"callback":"timeInfo1"}},{"name":"time","arguments":{"callback":"timeInfo2"}},{"name":"time","arguments":{"callback":"timeInfo3"}}]}
+{"id":"t_0281","calls":[{"name":"listofallcircuitswithinaraceinayear","arguments":{"round":"1","year":"2020"}}]}
+{"id":"t_0432","calls":[{"name":"get_a_conversation_turn","arguments":{"is_id":101}},{"name":"get_a_conversation_turn","arguments":{"is_id":102}}]}
+{"id":"t_0375","calls":[]}
+{"id":"t_0398","calls":[{"name":"calculate_quarterly_dividend","arguments":{"total_dividend":20000,"num_shares":5000}},{"name":"matrix_multiply","arguments":{"matrix_a":[[1,2,3],[4,5,6]],"matrix_b":[[7,8],[9,10],[11,12]]}},{"name":"create_histogram","arguments":{"data":[1,2,3,4,5,6,7,8,9,10],"bins":4}}]}
+{"id":"t_0394","calls":[{"name":"shazam_songs_get_details","arguments":{"is_id":"12345","locale":"fr-FR"}}]}
+{"id":"t_0252","calls":[{"name":"triage_virtual","arguments":{"is_id":"XYZ789"}}]}
+{"id":"t_0385","calls":[{"name":"find_majority_element","arguments":{"nums":[1,2,3,4,5,6,7,8,9,10,10,10,10,10]}},{"name":"remove_duplicates","arguments":{"lst":[1,1,2,2,3,3]}}]}
+{"id":"t_0396","calls":[{"name":"independent_albums","arguments":{"week":"2023-01-01"}}]}
+{"id":"t_0301","calls":[{"name":"get_channel_points_context","arguments":{"channel":"shroud"}},{"name":"get_channel_points_context","arguments":{"channel":"ninja"}},{"name":"get_channel_points_context","arguments":{"channel":"riotgames"}}]}
+{"id":"t_0226","calls":[{"name":"webcams_list_limit_limit_offset","arguments":{"limit":30,"offset":5,"lang":"de"}}]}
+{"id":"t_0123","calls":[{"name":"actors_random","arguments":{"limit":10}},{"name":"ott_providers","arguments":{"region":"IN"}}]}
+{"id":"t_0002","calls":[]}
+{"id":"t_0315","calls":[{"name":"match_details_by_id","arguments":{"match_id":"12345"}},{"name":"match_details_by_id","arguments":{"match_id":"67890"}}]}
+{"id":"t_0042","calls":[{"name":"top_free_ipad_apps","arguments":{"country":"us","category":"6016","num":50}},{"name":"get_region_details","arguments":{"region_code":"CA","country_code":"us"}},{"name":"crimes_at_location","arguments":{"date":"2022-01-01","lat":"51.5074","lng":"-0.1278"}}]}
+{"id":"t_0057","calls":[{"name":"top_news","arguments":{"region":"CA","hl":"en"}},{"name":"exact_url_non_english","arguments":{"domain":"example.es"}}]}
+{"id":"t_0148","calls":[]}
+{"id":"t_0419","calls":[{"name":"market_data","arguments":{"ticker":"AAPL"}},{"name":"market_data","arguments":{"ticker":"TSLA"}},{"name":"latest_exchange_rates","arguments":{"currencies":"EUR,GBP"}}]}
+{"id":"t_0051","calls":[{"name":"event_details","arguments":{"event_id":45678}},{"name":"event_details","arguments":{"event_id":56789}}]}
+{"id":"t_0231","calls":[{"name":"stock_get_stock_price","arguments":{"symbol":"TSLA","region":"AU"}}]}
+{"id":"t_0006","calls":[{"name":"fertility_window_get","arguments":{"menstrual_date":"2023-02-15","cycle_length":30}},{"name":"view_all_food_items","arguments":{}}]}
+{"id":"t_0418","calls":[{"name":"get_analytics","arguments":{"p":"your_api_key","subaccounts":"12345"}}]}
+{"id":"t_0457","calls":[]}
+{"id":"t_0351","calls":[{"name":"get_geo_location_of_ip_address","arguments":{"ip":"1.1.1.1"}},{"name":"models_by_make","arguments":{"make":"Honda"}}]}
+{"id":"t_0348","calls":[{"name":"market_growth_technology_stocks","arguments":{"start":0}},{"name":"market_growth_technology_stocks","arguments":{"start":5}}]}
+{"id":"t_0161","calls":[{"name":"independent_samples_t_test","arguments":{"sample1":[0.5,0.6,0.7,0.8,0.9],"sample2":[1.1,1.2,1.3,1.4,1.5],"alpha":0.05}}]}
+{"id":"t_0108","calls":[]}
+{"id":"t_0204","calls":[{"name":"getplatformlist","arguments":{"page":5}},{"name":"filter_group_giveaways","arguments":{"platform":"ps4","type":"game.dlc"}},{"name":"roll","arguments":{"sides":12,"modifier":4}}]}
+{"id":"t_0129","calls":[]}
+{"id":"t_0179","calls":[{"name":"full_data","arguments":{"keyword":"digital marketing"}},{"name":"analysis","arguments":{"url":"https://www.example.com"}}]}
+{"id":"t_0476","calls":[{"name":"get_product","arguments":{"is_id":456789,"locale":"es_ES"}}]}
+{"id":"t_0183","calls":[{"name":"get_company_ads_count","arguments":{"company_id":"XYZ789"}},{"name":"getcountrybynumber","arguments":{"q":"5551234567"}}]}
+{"id":"t_0413","calls":[]}
+{"id":"t_0193","calls":[{"name":"consumers_detail","arguments":{"is_id":"99887766"}},{"name":"get_vessel_photo","arguments":{"shipid":"44332211"}}]}
+{"id":"t_0382","calls":[{"name":"get_post_data_download_video_photo","arguments":{"post_id":"adPXX3Q"}},{"name":"get_post_data_download_video_photo","arguments":{"post_id":"bYqZL4R"}}]}
+{"id":"t_0327","calls":[{"name":"get_a_conversation_turn","arguments":{"is_id":67890}},{"name":"get_a_conversation_turn","arguments":{"is_id":12345}}]}
+{"id":"t_0040","calls":[{"name":"euclidean_distance","arguments":{"point_a":[1.5,2.5],"point_b":[4.2,6.8]}}]}
+{"id":"t_0371","calls":[{"name":"get_latest_current_block","arguments":{"chain":"bsc"}}]}
+{"id":"t_0175","calls":[]}
+{"id":"t_0046","calls":[{"name":"classify","arguments":{"text":"Digital marketing trends in 2023"}}]}
+{"id":"t_0286","calls":[]}
+{"id":"t_0276","calls":[{"name":"get_voice","arguments":{"text":"Good morning, everyone!","speaker":"Miku"}}]}
+{"id":"t_0150","calls":[{"name":"get_news","arguments":{"category":"technology","region":"us"}}]}
+{"id":"t_0235","calls":[{"name":"is_power_of_two","arguments":{"num":128}},{"name":"cell_density","arguments":{"od":0.5,"dilution":2,"factor":1000000000.0}}]}
+{"id":"t_0073","calls":[{"name":"t2g_kurs_check","arguments":{"date":"2023-05-25","valuta":"CAD"}},{"name":"get_products_in_category","arguments":{"category":"Home Decor","limit":8,"skip":15}}]}
+{"id":"t_0449","calls":[{"name":"find_next_greater_element","arguments":{"nums":[9,7,5,3,1]}},{"name":"future_investment_value","arguments":{"present_value":3000,"annual_interest_rate":0.04,"years":15}}]}
+{"id":"t_0331","calls":[{"name":"get_companies_by_sic_code","arguments":{"sic_code":4911}},{"name":"getrandomsolution","arguments":{"position":"UFF UUF"}}]}
+{"id":"t_0361","calls":[{"name":"prematchform","arguments":{"is_id":65432}},{"name":"prematchform","arguments":{"is_id":32145}}]}
